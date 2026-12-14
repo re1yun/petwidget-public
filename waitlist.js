@@ -9,6 +9,9 @@
   var MESSAGES = {
     invalid_email: "이메일 주소를 다시 확인해 주세요.",
     launch_notice_required: "[필수] 출시 안내 이메일 수신에 동의해야 신청할 수 있어요.",
+    age16_confirmation_required: "만 16세 이상 확인이 필요해요.",
+    invalid_consent_copy_version: "신청 정보를 처리하지 못했어요. 페이지를 새로 고친 뒤 다시 시도해 주세요.",
+    origin_not_allowed: "허용되지 않은 주소에서의 요청이에요. 공식 안내 페이지에서 다시 시도해 주세요.",
     already_registered: "이미 신청된 이메일이에요. 출시되면 이 주소로 알려 드릴게요.",
     consent_copy_version_required: "신청 정보를 처리하지 못했어요. 잠시 뒤 다시 시도해 주세요.",
     invalid_opt_in: "선택 동의 값을 처리하지 못했어요. 페이지를 새로 고친 뒤 다시 시도해 주세요.",

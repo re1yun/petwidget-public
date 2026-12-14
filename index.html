@@ -1,10 +1,16 @@
 <!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>온둥 </title><style>body{font-family:-apple-system,'Apple SD Gothic Neo','Noto Sans KR',sans-serif;max-width:760px;margin:0 auto;padding:20px;line-height:1.7;color:#2B2B29;background:#FAF7EF}
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src https://*.supabase.co; img-src 'self'; form-action 'none'; base-uri 'none'; object-src 'none'">
+<meta name="referrer" content="no-referrer">
+<title>온둥 - 친구와 함께 키우는 펫</title><style>body{font-family:-apple-system,'Apple SD Gothic Neo','Noto Sans KR',sans-serif;max-width:760px;margin:0 auto;padding:20px;line-height:1.7;color:#2B2B29;background:#FAF7EF}
 h1,h2,h3{line-height:1.3}table{border-collapse:collapse;width:100%;font-size:14px}td,th{border:1px solid #ccc;padding:6px;vertical-align:top}
 blockquote{margin:12px 0;padding:6px 14px;background:#fff;border-left:4px solid #bbb}.meta{font-size:13px;color:#666;border-bottom:1px solid #ddd;margin-bottom:18px}
-.waitlist{background:#fff;border:1px solid #ddd;border-radius:10px;padding:18px;margin:24px 0}.waitlist label{display:block}.check{display:flex;gap:8px;margin:10px 0}.waitlist input[type=email],.waitlist input[type=url]{width:100%;box-sizing:border-box;padding:8px;font-size:16px}.notice,.help{font-size:14px}button{padding:8px;font-size:16px}nav a{margin-right:14px}code{background:#eee;padding:1px 4px;border-radius:4px}</style></head><body><nav><a href="index.html">처음</a><a href="privacy/">개인정보 처리방침</a><a href="terms/">이용약관</a><a href="support/">고객지원</a><a href="archive/friend-test/">이전 문서</a></nav>
-<div class="meta">문서 버전  · 원본 petwidget-docs 4e8eef4</div>
-<h1>온둥 — 같이 키우는 위젯 펫</h1><section class="waitlist" aria-labelledby="wl-title">
+nav a{margin-right:14px}code{background:#eee;padding:1px 4px;border-radius:4px}
+.subtitle{color:#555;margin-top:-8px}
+.waitlist{background:#fff;border:1px solid #ddd;border-radius:10px;padding:16px 18px;margin:24px 0}.waitlist label{display:block}.waitlist .field{margin:12px 0}.waitlist input[type=email],.waitlist input[type=url]{width:100%;box-sizing:border-box;font-size:16px;padding:8px;border:1px solid #999;border-radius:6px}.waitlist .check{display:flex;gap:8px;align-items:flex-start;margin:10px 0}.waitlist .check input{margin-top:6px;width:18px;height:18px;flex:none}.waitlist .help,.waitlist .notice{font-size:13px;color:#555}.waitlist button{font-size:16px;padding:8px 18px;border-radius:6px;border:1px solid #2B2B29;background:#2B2B29;color:#fff;cursor:pointer}.waitlist button:disabled{opacity:.5;cursor:default}.waitlist button.secondary{background:#fff;color:#2B2B29}.wl-status{min-height:1.7em;margin:10px 0 0}.wl-error{color:#B00020}.waitlist :focus-visible{outline:3px solid #2B6CB0;outline-offset:2px}</style></head><body><nav><a href="index.html">처음</a><a href="privacy/">개인정보 처리방침</a><a href="terms/">이용약관</a><a href="support/">고객지원</a><a href="archive/friend-test/">이전 문서</a></nav>
+<div class="meta">원본 petwidget-docs 4e8eef4</div>
+<h1>온둥 - 친구와 함께 키우는 펫</h1>
+<p class="subtitle">홈 화면 위젯에서 돌봐요</p>
+<section class="waitlist" aria-labelledby="wl-title">
 <h2 id="wl-title">온둥 출시 안내 신청</h2>
 <p>온둥이 출시되면, 신청하신 이메일로 출시 소식을 1회 보내 드립니다. 친구·가족과 위젯에서 같이 키우는 펫 앱입니다.</p>
 <form id="waitlist-form" method="post" novalidate>
@@ -15,7 +21,7 @@ blockquote{margin:12px 0;padding:6px 14px;background:#fff;border-left:4px solid 
 </div>
 <div class="check"><input type="checkbox" id="wl-launch" name="launch_notice_opt_in" required aria-required="true"><label for="wl-launch">[필수] 출시 안내 이메일(광고성 정보) 수신에 동의합니다. 온둥 출시 시 1회 안내하며, 메일 하단에서 언제든 수신거부할 수 있습니다.</label></div>
 <div class="check"><input type="checkbox" id="wl-marketing" name="marketing_opt_in"><label for="wl-marketing">[선택] 이벤트·혜택 등 광고성 정보 이메일 수신에 동의합니다.</label></div>
-<div class="check"><input type="checkbox" id="wl-age" required><label for="wl-age">[필수] 만 16세 이상이에요.</label></div>
+<div class="check"><input type="checkbox" id="wl-age" name="age16_confirmed" required aria-required="true"><label for="wl-age">[필수] 만 16세 이상이에요.</label></div>
 <button type="submit" id="wl-submit">출시 안내 신청</button>
 <p id="wl-status" class="wl-status" role="status" aria-live="polite" aria-atomic="true"></p>
 </form>
@@ -26,4 +32,6 @@ blockquote{margin:12px 0;padding:6px 14px;background:#fff;border-left:4px solid 
 <button type="button" id="wl-copy" class="secondary">링크 복사</button>
 </div>
 <p class="notice">개인정보 안내: 이메일은 출시 안내 발송을 위해 수집하며, 선택 동의자에게는 이벤트·할인 메일 발송에도 씁니다. 필수 동의만 한 경우 출시 안내 발송 후 6개월간 보관하고, 그 전에 수신거부하면 지체 없이(늦어도 10일 이내) 삭제합니다. 선택 동의까지 한 경우 철회할 때까지 보관하고, 철회 처리 결과를 알린 뒤, 철회일과 출시 안내 발송 후 6개월 시점 중 늦은 날에 삭제합니다. 필수 미동의 시 신청 불가, 선택 미동의 시에도 신청 가능. 자세한 내용은 개인정보처리방침을 확인해 주세요. <a href="https://re1yun.github.io/petwidget-public/privacy/">개인정보처리방침 링크</a></p>
-</section><script src="config.js"></script><script src="waitlist.js"></script><p>문의: on.doong.service@gmail.com</p></body></html>
+</section>
+<script src="config.js"></script><script src="waitlist.js"></script>
+<p>문의: <a href="mailto:on.doong.service@gmail.com">on.doong.service@gmail.com</a> · <a href="support/">고객지원</a></p></body></html>
